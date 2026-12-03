@@ -20,8 +20,8 @@ The codebase prioritizes clean separation of concerns, financial calculation acc
 
 ### Clone & Build from Terminal
 ```bash
-git clone <your-repository-url>
-cd DemoWallet
+git clone <https://github.com/JohnnyDesu/demo-wallet.git>
+cd demo-wallet
 
 # Run unit tests and Android Lint static/security analysis
 ./gradlew testDebugUnitTest lintDebug
@@ -34,7 +34,7 @@ cd DemoWallet
 ### Install & Launch on a Connected Emulator or Device
 ```bash
 ./gradlew installDebug
-adb shell am start -n com.example.demowallet/.MainActivity
+adb shell am start -n com.hybrid.demowallet/.MainActivity
 ```
 Alternatively, open the root directory in **Android Studio**, wait for Gradle sync to complete, select an emulator or physical device (API 26+), and click **Run ('app')**. No API keys, local secrets, or external backend setup are required.
 
