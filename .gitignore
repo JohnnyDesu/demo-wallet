@@ -1,0 +1,38 @@
+# Compiled binaries & Gradle build outputs
+*.apk
+*.aab
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+app/build/
+.gradle/
+.kotlin/
+
+# Local SDK paths & environment secrets (never commit)
+local.properties
+*.env
+secrets.properties
+
+# Keystores & signing credentials
+*.jks
+*.keystore
+*.pem
+*.pk8
+
+# Android Studio / IntelliJ IDEA temporary & user-specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

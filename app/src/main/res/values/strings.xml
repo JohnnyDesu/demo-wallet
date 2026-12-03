@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">demo wallet</string>
+    <string name="my_wallet">My Wallet</string>
+    <string name="logout">Logout</string>
+    <string name="select_an_account_to_view_its_30_day_statement">Select an account to view its 30-day statement</string>
+    <string name="no_wallet_accounts_available">No wallet accounts available.</string>
+    <string name="retry">Retry</string>
+    <string name="account_balance_format">Balance: %1$s</string>
+    <string name="transaction_balance_after_format">Balance %1$s</string>
+</resources>
