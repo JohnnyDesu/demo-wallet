@@ -3,7 +3,6 @@ package com.hybrid.demowallet.ui.auth
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.hybrid.demowallet.domain.repository.AuthRepository
-import com.hybrid.demowallet.domain.repository.WalletRepository
 import com.hybrid.demowallet.domain.usecase.login_usecase.LoginResult
 import com.hybrid.demowallet.domain.usecase.login_usecase.LoginUseCase
 import com.hybrid.demowallet.ui.common.state.AuthUiState
@@ -17,7 +16,7 @@ class AuthViewModel(
     private val loginUseCase: LoginUseCase
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow<AuthUiState>(
+    private val _uiState = MutableStateFlow(
         if (authRepository.isLoggedIn()) AuthUiState.Authenticated else AuthUiState.Idle
     )
     val uiState: StateFlow<AuthUiState> = _uiState.asStateFlow()
